@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Ember Clash — Two-Player Fighting Game</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #160a18;
+    min-height: 100%;
+    font-family: Arial, Helvetica, sans-serif;
+  }
+  body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+  }
+  #wrap {
+    width: min(1280px, 100vw);
+  }
+  canvas {
+    display: block;
+    width: 100%;
+    height: auto;
+    background: #241533;
+    image-rendering: auto;
+  }
+  #foot {
+    color: #8a7a92;
+    font-size: 13px;
+    text-align: center;
+    padding: 8px 12px 16px;
+    line-height: 1.5;
+  }
+  #foot b { color: #cbb8d4; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="foot">
+    <b>EMBER CLASH</b> — a two-player fighting game. P1: A/D move, W jump, S crouch,
+    F jab, G heavy, H special. P2: Arrow keys, , jab, . heavy, / special.
+    Hold away from your opponent to block. Double-tap a direction to dash. M mutes.
+  </div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
